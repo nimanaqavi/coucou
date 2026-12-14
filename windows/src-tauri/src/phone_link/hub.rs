@@ -26,7 +26,7 @@ use tokio::sync::mpsc;
 pub const APPROVAL_TTL_MS: u64 = 115_000;
 
 const MAX_SESSIONS: usize = 16;
-const MAX_COMMAND_CHARS: usize = 500;
+const MAX_COMMAND_CHARS: usize = 12_000;
 const MAX_TEXT_CHARS: usize = 200;
 /// Details (cap `details`): at most this many steps per session, each cut at MAX_TEXT_CHARS.
 pub const MAX_STEPS: usize = 20;

@@ -58,7 +58,7 @@ const PARENT_POLL: Duration = Duration::from_millis(100);
 const DROPPED_FIELDS: &[&str] = &["tool_response", "tool_output", "transcript_path"];
 /// Longest string forwarded for any single field; the island truncates to far
 /// less than this anyway.
-const MAX_FIELD_LEN: usize = 2_000;
+const MAX_FIELD_LEN: usize = 12_000;
 
 mod statusline;
 
